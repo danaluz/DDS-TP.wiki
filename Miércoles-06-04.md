@@ -1,0 +1,2 @@
+### Miércoles 06/04
+Armé un diagrama de Clase preliminar, que se puede ver [aca](https://onedrive.live.com/redir?resid=D1EF52E894BA2A0B!988&authkey=!AHABCgVKi3t_jVk&v=3&ithint=photo%2cpng). Además de todos los demás Commits que ya se hicieron.
