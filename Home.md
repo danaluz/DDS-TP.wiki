@@ -1,15 +1,5 @@
-Welcome to the DDS-TP wiki!
+# ITERATION 1
 
-# The Story So Far
-### Miércoles 06/04
-Está creado un diagrama de Clase preliminar
-![](![Diagrama de Clases](https://onedrive.live.com/redir?resid=D1EF52E894BA2A0B!988&authkey=!AHABCgVKi3t_jVk&v=3&ithint=photo%2cpng))
-
-
-
-
-***
-ITERATION 1
 # Contexto
 El gobierno de la ciudad, con el objetivo descentralizar el acceso a la información y
 disminuir la congestión en centros de Gestión y Participación (CGPs), quiere llevar a cabo
