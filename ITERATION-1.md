@@ -1,5 +1,3 @@
-# ITERATION 1
-
 # Contexto
 El gobierno de la ciudad, con el objetivo descentralizar el acceso a la información y
 disminuir la congestión en centros de Gestión y Participación (CGPs), quiere llevar a cabo
