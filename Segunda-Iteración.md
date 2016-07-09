@@ -4,10 +4,10 @@ En esta iteración, la búsqueda por puntos de interés se vuelve más compleja:
 *  Por un lado, necesitamos agregar lo necesario al modelo de dominio para que un administrador pueda agregar, modificar y quitar puntos del mapa. 
 *  Por otro lado, se incorporan nuevos orígenes de datos de puntos de interés, que se detallan a continuación:  
 
-#Caso 1
+###Caso 1
 Búsqueda de puntos de interés de nuestro sistema Muchos de los puntos de interés están almacenados en nuestro sistema. Esto no debe cambiar y seguir funcionando tal como hasta ahora. 
 
-#Caso 2: CGPs  
+###Caso 2: CGPs  
 Para consultar los CGP se dispone de un componente desarrollado en forma externa. El servicio acepta como parámetro un string que puede corresponder a la calle o zona, y devuelve la lista de CGPs disponibles según el siguiente formato:  
 Lista de CGPs, un objeto de la clase CentroDTO 
 *  int: número de la comuna (ej: 3) 
@@ -22,7 +22,7 @@ Lista de CGPs, un objeto de la clase CentroDTO
  ■ int: horario hasta (18) 
  ■ int: minutos hasta (0)  
   
-#Caso 3: Bancos 
+###Caso 3: Bancos 
 Para consultar las entidades bancarias se cuenta con un servicio desarrollado en forma externa. El servicio acepta como parámetro un string que representa el nombre del banco y otro con un nombre de servicio, y devuelve los bancos que cumplen ambos criterios (AND). La respuesta es en el siguiente formato JSON:   
 ``[    { "banco": "Banco de la Plaza",       
 "x": -35.9338322,       
